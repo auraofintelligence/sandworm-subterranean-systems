@@ -6,7 +6,8 @@
 
 - First substantive build: 14 June 2026.
 - GitHub repository: [sandworm-subterranean-systems](https://github.com/auraofintelligence/sandworm-subterranean-systems).
-- Public site: [visit the public site](https://auraofintelligence.github.io/sandworm-subterranean-systems/).
+- Public site (Cloudflare Workers): [Open Sandworm Subterranean Systems](https://sandworm-subterranean-systems.auraofintelligence.workers.dev/).
+- Tunnel Studio: [Open Tunnel Studio](https://sandworm-subterranean-systems.auraofintelligence.workers.dev/tunnel-studio).
 
 ## Related public projects
 
@@ -35,11 +36,13 @@ Each link below reflects an evidenced family, lineage or direct connection. This
 
 Sandworm Subterranean Systems is an exploratory, self-sovereign public website about why careful subterranean work might matter: autonomous transport arteries, fewer wildlife road hits, less road damage, 24/7 town connection, erosion control, future tunnel spoil as a resource, geopolymer blocks, artificial reefs, quiet wave-energy questions, sand batteries, community wealth and film/documentary trails.
 
-The site is built as static HTML so it can run on GitHub Pages without a build service.
+The current public site is hosted on Cloudflare Workers. This repository also contains the original static HTML site, which runs on GitHub Pages without a build service.
 
-## Public page
+## Open Sandworm
 
-- [Open Sandworm Subterranean Systems](https://auraofintelligence.github.io/sandworm-subterranean-systems/)
+- [Sandworm Subterranean Systems on Cloudflare Workers](https://sandworm-subterranean-systems.auraofintelligence.workers.dev/)
+- [Tunnel Studio](https://sandworm-subterranean-systems.auraofintelligence.workers.dev/tunnel-studio)
+- [Original GitHub Pages site](https://auraofintelligence.github.io/sandworm-subterranean-systems/)
 
 ## How it works
 
