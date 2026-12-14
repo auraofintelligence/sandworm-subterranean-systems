@@ -1,5 +1,23 @@
 # Sandworm Subterranean Systems
 
+## Sandworm Island Infrastructure
+
+[**Open the visual command centre**](https://sandworm-subterranean-systems.auraofintelligence.workers.dev/command-centre)
+
+The Gumpi ferry terminal upgrade is the starting point. The proposal keeps the Stradbroke Flyer at One Mile, rebuilds Junner Street for SeaLink and connects both landings to solar parking on Mallon Street. Try the two-way Dunwich loop before exploring the wider island network.
+
+| Explore | What you can try |
+| --- | --- |
+| [Gumpi ferry proposal](https://sandworm-subterranean-systems.auraofintelligence.workers.dev/gumpi) | Walk through the terminal case, compare parking options and inspect the [3D stations](https://sandworm-subterranean-systems.auraofintelligence.workers.dev/gumpi-stations?site=junner). |
+| [Dunwich loop trial](https://sandworm-subterranean-systems.auraofintelligence.workers.dev/tunnel-studio?start=straddie&service=stages) | Compare both directions to the ferries, follow excavation and allocate the sand. The simulation stops at the completed loop. Wider construction assumes the trial succeeds. |
+| [Straddie map](https://sandworm-subterranean-systems.auraofintelligence.workers.dev/tunnel-studio?start=straddie) | Edit the V11 network of nine lines, compare junctions, explore beach access and check water constraints. |
+| [SMBI household services](https://sandworm-subterranean-systems.auraofintelligence.workers.dev/smbi-builder) | Lay utility mains and property branches. Explore [maintenance access in 3D](https://sandworm-subterranean-systems.auraofintelligence.workers.dev/smbi-services?view=ride). The [passenger subway](https://sandworm-subterranean-systems.auraofintelligence.workers.dev/smbi-subway) is a separate model. |
+| [Mallon workshop](https://sandworm-subterranean-systems.auraofintelligence.workers.dev/command-centre#workshop) | Visit the assembly shed, compare test beds and simulate TBM production for Dunwich and SMBI in parallel. |
+
+The starting maps are included. Edits stay in the browser on the site where they were made. Export JSON to move a draft between devices or sites. Route lengths, cutting days and material quantities are educational scenarios. The proposed tunnels have no assumed funding or approval.
+
+[Cloudflare edition source and tests](https://github.com/auraofintelligence/sandworm-subterranean-systems/tree/cloudflare-first-principles) · [Original GitHub Pages edition](https://auraofintelligence.github.io/sandworm-subterranean-systems/)
+
 <!-- github-organisation:start -->
 
 ## Project links and history
