@@ -1,8 +1,12 @@
-# Sandworm Subterranean Systems | Island infrastructure edition
+# Sandworm Island Infrastructure · Historical edition
 
-[Open the visual command centre](https://sandworm-subterranean-systems.auraofintelligence.workers.dev/command-centre) · [Run the Dunwich trial](https://sandworm-subterranean-systems.auraofintelligence.workers.dev/tunnel-studio?start=straddie&service=stages)
+**Development has moved to [auraofintelligence/sandworm-island-infrastructure](https://github.com/auraofintelligence/sandworm-island-infrastructure).** Its `main` branch supplies the [live island journey](https://sandworm-subterranean-systems.auraofintelligence.workers.dev/island-tour) and [technical command centre](https://sandworm-subterranean-systems.auraofintelligence.workers.dev/command-centre).
 
-The Gumpi ferry terminal upgrade anchors this independent Cloudflare edition. The original GitHub Pages edition stays on main. Island infrastructure revision 15 December 2026.
+This `cloudflare-first-principles` branch preserves the earlier work on the Gumpi ferry terminal, Straddie maps, Bay Islands and the Mallon workshop. The new repository carries its commit history forward. The [original GitHub Pages site](https://auraofintelligence.github.io/sandworm-subterranean-systems/) remains on [this repository’s main branch](https://github.com/auraofintelligence/sandworm-subterranean-systems/tree/main).
+
+## Historical notes · 15 December 2026
+
+The notes below describe the files in this branch. Links to the Workers address open the current site, which has continued to evolve.
 
 17 chapters including the six-page Gumpi case, licence, cost and material scenario calculators, robotic aquaculture and off-world construction analogue research, selected existing raster concept artwork and a PNG favicon, responsive navigation, footer chapter links, previous/next and return to top. No accounts, backend or telemetry. The 3D viewer serves its own copy of Three.js. This is not an approved engineering design.
 
@@ -20,7 +24,7 @@ The four field photographs are from the Gumpi Open Data Lab, captures 1, 13, 15 
 
 The $41 million figure is the published City Deal commitment. This project makes no fixed-price offer. Package inputs are deliberately blank until measured or assigned an explicit working basis. Saved JSON stays with the user. Keep personal or commercially restricted details out of public submissions.
 
-Run `node --test tests/*.cjs` to check the panorama rules, costing and staffing. When editing the register, update gumpi-evidence.html and gumpi-register.csv together. Check the Cloudflare production branch before changing deployment configuration.
+Run `node --test tests/*.cjs` to check the panorama rules, costing and staffing. When editing the register, update gumpi-evidence.html and gumpi-register.csv together. See the current repository for production changes.
 
 ## Gumpi station viewer
 
@@ -68,7 +72,7 @@ All four sites accept `&view=bores`. A short platform tunnel sits alongside the 
 
 Open `tunnel-studio.html?start=straddie&service=excavate` for the Dunwich construction trial from Mallon Street North. Try one machine in either direction or two sharing the yard. The yard supplies the tunnel lining and takes the excavated material back. The 3D assembly and dive at `mallon-yard.html?view=launch` illustrate the launch separately from the production clock. Placement, timing, recovery and imported materials are editable assumptions. The 12 ft yard comparison and 4 m passenger station use different clear diameters. Neither defines the finished design.
 
-Keep the government version intact. junner-berths.js contains the three ramps, public jetty and new passenger pontoon. junner-hall.js describes the proposed pavilion within the hall footprint. The roof treatment, illustrative vessels, landscaping detail and train station are visual proposals. Check the Plan view against the [Queensland plan](https://www.yoursay-projects.tmr.qld.gov.au/download_file/view/7051/1554#page=3) and refresh the corresponding 3D still when a layout changes. Test navigation from the station gallery, return link and mobile camera controls. Run `node --test tests/*.cjs` before deployment.
+Keep the government version intact. junner-berths.js contains the three ramps, public jetty and new passenger pontoon. junner-hall.js describes the proposed pavilion within the hall footprint. The roof treatment, illustrative vessels, landscaping detail and train station are visual proposals. Check the Plan view against the [Queensland plan](https://www.yoursay-projects.tmr.qld.gov.au/download_file/view/7051/1554#page=3) and refresh the corresponding 3D still when a layout changes. Test navigation from the station gallery, return link and mobile camera controls. Run `node --test tests/*.cjs` when checking the historical files.
 
 ## Tunnel Studio
 
@@ -108,9 +112,9 @@ Station and Studio playback starts with four pods. By demand follows the selecte
 
 Excavate follows the active line. The Dunwich clock follows installed rings from the yard including preparation. The optional rate worksheet and routes without the pilot use separate target assumptions. The playback speed is for viewing. At completion covers either the active line or the combined project, with one diameter and one set of trial inputs. The 3D centreline length uses true depths even when display depth is exaggerated. Projected energy covers excavation, pumping, movement and feed preparation. The optional Prufrock comparison uses a 14 ft nominal excavation diameter with a 150 ft/day trial rate, the midpoint of the 100–200 ft/day description in [the Steve Davis interview](https://a16z.com/the-boring-company-the-future-underground/). [Prufrock’s one mile per week](https://www.boringcompany.com/prufrock) is a target. Use Prufrock trial changes only diameter and rate. For that rate comparison each machine takes an equal share of the distance. Calendar days equal total machine-days times seven divided by machine count and work days per week. The rate includes usual operational stops. Launches, relocation and station works are excluded. Loose volume uses the entered percentage increase over the in-place volume. Material examples fill empty fields only. Energy intensities require separate inputs. Dry solids use in-place dry density. Recovery and quartz content are independent percentages. Paving and thermal storage are possible feed allocations before manufacturing losses.
 
-## Deploy
+## Publishing today
 
-Cloudflare Workers static assets: connect this repository and select branch `cloudflare-first-principles`, use the included wrangler.jsonc, no build step, deploy command `npx wrangler deploy`. Alternatively Cloudflare Pages: select this branch, no framework or build command, output directory `public`. Do not change the original GitHub Pages source branch.
+Cloudflare Workers Builds tracks [the new repository’s main branch](https://github.com/auraofintelligence/sandworm-island-infrastructure/tree/main). Use its [release instructions](https://github.com/auraofintelligence/sandworm-island-infrastructure#deploy) for site changes. The Wrangler configuration here is preserved for historical reference.
 
 ## Sources
 
