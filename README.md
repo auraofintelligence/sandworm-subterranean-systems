@@ -1,22 +1,19 @@
 # Sandworm Subterranean Systems
 
-## Sandworm Island Infrastructure
+[Explore the original site](https://auraofintelligence.github.io/sandworm-subterranean-systems/) · [Take the current island journey](https://sandworm-subterranean-systems.auraofintelligence.workers.dev/island-tour) · [Current source and tests](https://github.com/auraofintelligence/sandworm-island-infrastructure)
 
-[**Open the visual command centre**](https://sandworm-subterranean-systems.auraofintelligence.workers.dev/command-centre)
+This repository preserves the original Sandworm website and its Markdown builders. The project began with questions about wildlife, island travel, coastal protection and what local communities could make together.
 
-The Gumpi ferry terminal upgrade is the starting point. The proposal keeps the Stradbroke Flyer at One Mile, rebuilds Junner Street for SeaLink and connects both landings to solar parking on Mallon Street. Try the two-way Dunwich loop before exploring the wider island network.
+## Which edition do I need?
 
-| Explore | What you can try |
+| If you want to… | Start here |
 | --- | --- |
-| [Gumpi ferry proposal](https://sandworm-subterranean-systems.auraofintelligence.workers.dev/gumpi) | Walk through the terminal case, compare parking options and inspect the [3D stations](https://sandworm-subterranean-systems.auraofintelligence.workers.dev/gumpi-stations?site=junner). |
-| [Dunwich loop trial](https://sandworm-subterranean-systems.auraofintelligence.workers.dev/tunnel-studio?start=straddie&service=stages) | Compare both directions to the ferries, follow excavation and allocate the sand. The simulation stops at the completed loop. Wider construction assumes the trial succeeds. |
-| [Straddie map](https://sandworm-subterranean-systems.auraofintelligence.workers.dev/tunnel-studio?start=straddie) | Edit the V11 network of nine lines, compare junctions, explore beach access and check water constraints. |
-| [SMBI household services](https://sandworm-subterranean-systems.auraofintelligence.workers.dev/smbi-builder) | Lay utility mains and property branches. Explore [maintenance access in 3D](https://sandworm-subterranean-systems.auraofintelligence.workers.dev/smbi-services?view=ride). The [passenger subway](https://sandworm-subterranean-systems.auraofintelligence.workers.dev/smbi-subway) is a separate model. |
-| [Mallon workshop](https://sandworm-subterranean-systems.auraofintelligence.workers.dev/command-centre#workshop) | Visit the assembly shed, compare test beds and simulate TBM production for Dunwich and SMBI in parallel. |
+| Read the original proposal or use the builders | [Original GitHub Pages site](https://auraofintelligence.github.io/sandworm-subterranean-systems/) and this repository’s [main branch](https://github.com/auraofintelligence/sandworm-subterranean-systems/tree/main) |
+| Explore Straddie, the Bay Islands and Brisbane | [Island journey](https://sandworm-subterranean-systems.auraofintelligence.workers.dev/island-tour) or [technical command centre](https://sandworm-subterranean-systems.auraofintelligence.workers.dev/command-centre) |
+| Change the live island maps, 3D scenes, worksheets or tests | [sandworm-island-infrastructure](https://github.com/auraofintelligence/sandworm-island-infrastructure) on `main`. Cloudflare publishes that repository at the existing Workers address. |
+| Look up the earlier island development history | [cloudflare-first-principles](https://github.com/auraofintelligence/sandworm-subterranean-systems/tree/cloudflare-first-principles), retained here for reference |
 
-The starting maps are included. Edits stay in the browser on the site where they were made. Export JSON to move a draft between devices or sites. Route lengths, cutting days and material quantities are educational scenarios. The proposed tunnels have no assumed funding or approval.
-
-[Cloudflare edition source and tests](https://github.com/auraofintelligence/sandworm-subterranean-systems/tree/cloudflare-first-principles) · [Original GitHub Pages edition](https://auraofintelligence.github.io/sandworm-subterranean-systems/)
+Drafts belong to the browser and address where you saved them. Use the map’s JSON export to take a draft to another browser or site.
 
 <!-- github-organisation:start -->
 
@@ -24,7 +21,8 @@ The starting maps are included. Edits stay in the browser on the site where they
 
 - First substantive build: 14 June 2026.
 - GitHub repository: [sandworm-subterranean-systems](https://github.com/auraofintelligence/sandworm-subterranean-systems).
-- Public site (Cloudflare Workers): [Open Sandworm Subterranean Systems](https://sandworm-subterranean-systems.auraofintelligence.workers.dev/).
+- Current island source — [sandworm-island-infrastructure](https://github.com/auraofintelligence/sandworm-island-infrastructure).
+- Live site — [Open Sandworm Island Infrastructure](https://sandworm-subterranean-systems.auraofintelligence.workers.dev/).
 - Tunnel Studio: [Open Tunnel Studio](https://sandworm-subterranean-systems.auraofintelligence.workers.dev/tunnel-studio).
 
 ## Related public projects
@@ -52,28 +50,16 @@ Each link below reflects an evidenced family, lineage or direct connection. This
 
 <!-- github-organisation:end -->
 
-Sandworm Subterranean Systems is an exploratory, self-sovereign public website about why careful subterranean work might matter: autonomous transport arteries, fewer wildlife road hits, less road damage, 24/7 town connection, erosion control, future tunnel spoil as a resource, geopolymer blocks, artificial reefs, quiet wave-energy questions, sand batteries, community wealth and film/documentary trails.
+## How the original GitHub Pages site works
 
-The current public site is hosted on Cloudflare Workers. This repository also contains the original static HTML site, which runs on GitHub Pages without a build service.
-
-## Open Sandworm
-
-- [Sandworm Subterranean Systems on Cloudflare Workers](https://sandworm-subterranean-systems.auraofintelligence.workers.dev/)
-- [Tunnel Studio](https://sandworm-subterranean-systems.auraofintelligence.workers.dev/tunnel-studio)
-- [Original GitHub Pages site](https://auraofintelligence.github.io/sandworm-subterranean-systems/)
-
-## How it works
-
-The source of truth is `tools/build_site.py`.
-
-In simple terms:
+The original site is generated by [tools/build_site.py](tools/build_site.py).
 
 1. The Python file stores the page list, builder list, and source links.
 2. Running it writes the public `.html` pages.
 3. The builder pages let a visitor fill in a small form, preview Markdown, copy it, or download a `.md` file.
 4. Draft WebP hero images live in `assets/img/heroes/` and can be replaced later without changing the page structure.
 
-## Local build
+## Build the original edition locally
 
 ```powershell
 python tools\build_site.py
@@ -99,4 +85,4 @@ The source documents are treated as raw concept material. Public claims should s
 
 ## Licence and reuse
 
-See `LICENCE.md` for the local Sandworm licence. In short: people control their own generated Markdown, the public repo can be studied or forked as a scaffold for public-interest repos with honest attribution, and Sandworm story materials, brand assets and claims cannot be repackaged or presented as endorsement.
+See [LICENCE.md](LICENCE.md) for the local Sandworm licence. In short: people control their own generated Markdown, the public repo can be studied or forked as a scaffold for public-interest repos with honest attribution, and Sandworm story materials, brand assets and claims cannot be repackaged or presented as endorsement.
